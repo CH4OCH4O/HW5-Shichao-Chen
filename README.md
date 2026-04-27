@@ -144,4 +144,4 @@ This skill does not complete the task for the user, submit files, or guarantee t
 
 ## Video link
 
-Add video link here after recording.
+https://youtu.be/1kgPOxK8JWw
