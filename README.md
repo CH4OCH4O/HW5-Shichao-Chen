@@ -30,6 +30,8 @@ This makes the skill more reliable than a plain prompt because the script handle
 
 ## Folder structure
 
+
+```text
 .agents/
 └─ skills/
    └─ task-intake-organizer/
@@ -44,6 +46,7 @@ sample_inputs/
 └─ vague_message.txt
 
 README.md
+```
 
 ## How to use
 
