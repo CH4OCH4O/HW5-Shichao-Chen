@@ -1,0 +1,5 @@
+Week 5: Build a Reusable AI Skill
+
+For this assignment, create one reusable AI skill for a narrow task where a Python script is genuinely required. You need to create the standard skill folder structure, write a clear SKILL.md file with name and description, include a Python script inside scripts/, and show the skill being used in Codex or another approved coding assistant.
+
+Test the skill with three prompts: one normal case, one edge case, and one case where the skill should be cautious or limited. Record a 45-90 second walkthrough video. Your README.md must include the video link. Submit your GitHub repository link on Canvas. The assignment is due Sunday night.

@@ -1,0 +1,3 @@
+Project: AI Workflow Demo
+
+Please prepare the first draft by April 30. The final version is due May 5. Your submission should include the Python script, README.md, demo video link, and at least 3 test prompts. Upload the final GitHub repository link to Canvas.
